@@ -14,11 +14,11 @@ You can find long-form posts, contact information, and links to other cool stuff
 Here's the latest from my blog:
 
 <!-- BLOG-POST-LIST:START -->
+- [The End of the Road for Bitcraft](https://godless-internets.org/2027/01/01/the-end-of-the-road-for-bitcraft)
 - [Soulframing Before Tau](https://godless-internets.org/2026/11/29/soulframing-before-tau)
 - [Eating Around Town](https://godless-internets.org/2026/11/01/eating-around-town)
 - [Bitcraft&amp;#039;s Missing Bits](https://godless-internets.org/2026/10/11/bitcrafts-missing-bits)
 - [Valheim 1.0](https://godless-internets.org/2026/09/14/valheim-10)
-- [Unwritten Bitcraft Manual: Carts &amp;amp; Wagons](https://godless-internets.org/2026/09/08/unwritten-bitcraft-manual-carts-wagons)
 <!-- BLOG-POST-LIST:END -->
 
 I'm also active on the fediverse. You can follow me at [@owls@yshi.org](https://mastodon.yshi.org/@owls)!
